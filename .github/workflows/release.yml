@@ -90,7 +90,11 @@ jobs:
 
       - name: Publish release
         run: |
+          # eggless_chickens -> Eggless Chickens
+          read -ra words <<< "${DATAPACK//_/ }"
+          name="${words[*]^}"
+
           gh release create "$TAG" "$ARCHIVE" \
             --verify-tag \
-            --title "$DATAPACK $VERSION ($BRANCH)" \
+            --title "$name $VERSION ($BRANCH)" \
             --notes-file "$RUNNER_TEMP/changelog.md"
