@@ -1,0 +1,26 @@
+{
+  "pack": {
+    "description": [
+      {
+        "text": "Eggless Chickens - v1.0.0",
+        "color": "white"
+      },
+      {
+        "text": "\nBy:",
+        "color": "gray"
+      },
+      {
+        "text": "Jag3Dagster",
+        "color": "dark_purple"
+      },
+      {
+        "text": " (https://github.com/hedgehog-technologies)",
+        "color": "blue",
+        "italic": true
+      }
+    ],
+    "pack_format": 121,
+    "min_format": 121,
+    "max_format": 121
+  }
+}
